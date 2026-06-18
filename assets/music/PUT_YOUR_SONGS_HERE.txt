@@ -1,0 +1,2 @@
+여기에 song-01.mp3, song-02.mp3, song-03.mp3 파일을 넣으세요.
+파일명이 다르면 script.js의 playlist src를 수정하세요.

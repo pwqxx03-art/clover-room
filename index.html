@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clover Room — Personal Site</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="alternate icon" href="./assets/favicon.ico" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+  <meta name="theme-color" content="#72e6d2" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="floating-clovers" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="topbar__brand" href="./index.html">
+      <span class="brand-mark">🍀</span>
+      <span class="brand-text">CLOVER ROOM</span>
+    </a>
+    <nav class="topbar__nav" aria-label="페이지 메뉴">
+      <a href="./index.html" aria-current="page">Home</a>
+      <a href="./photo.html">Photo</a>
+      <a href="./music.html">Music</a>
+      <a href="./oc.html">OC</a>
+      <a href="./peso.html">Peso</a>
+      <a href="./couple.html">Couple</a>
+    </nav>
+  </header>
+
+  <main class="site-shell">
+    <aside class="left-panel cute-window">
+      <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+      <section class="profile-card">
+        <!-- 이미지 교체: assets/images/profile.png -->
+        <div class="profile-image image-slot" style="--slot-image: url('./assets/images/profile.png');">
+          <span>PROFILE<br>IMAGE</span>
+        </div>
+        <h1>YOUR NAME</h1>
+        <p class="profile-subtitle">mint clover mood · private archive</p>
+        <p class="profile-copy">
+          사진, 음악, 자캐 세계관, 페소, 커플링 기록을 조용히 모아두는 나만의 민트빛 방.
+        </p>
+      </section>
+      <section class="mini-note">
+        <strong>오늘의 한 줄</strong>
+        <p>“작은 행운을 모아, 나만의 세계를 꾸미는 중.”</p>
+      </section>
+    </aside>
+    <section class="center-panel cute-window">
+      <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="search-line">
+        <span>🔎</span>
+        <input type="text" value="Search for memories..." aria-label="검색창 예시" readonly />
+        <button type="button" aria-label="장식 버튼">➜</button>
+      </div>
+
+      <section class="hero hero--image-only">
+        <!-- 이미지 교체: assets/images/hero.png -->
+        <div class="hero__image hero__image--large image-slot wide" style="--slot-image: url('./assets/images/hero.png');">
+          <span>MAIN<br>IMAGE</span>
+        </div>
+      </section>
+
+      <section class="card-grid">
+        <article class="content-card big-card">
+          <span class="pill">Preview</span>
+          <h3>민트빛 개인 아카이브</h3>
+          <p>첫 화면은 너무 복잡하지 않게 소개와 대표 이미지 중심으로 정리했어.</p>
+          <div class="photo-grid">
+            <div class="image-slot thumb" style="--slot-image: url('./assets/images/photo-01.png');"><span>photo-01</span></div>
+            <div class="image-slot thumb" style="--slot-image: url('./assets/images/photo-02.png');"><span>photo-02</span></div>
+            <div class="image-slot thumb" style="--slot-image: url('./assets/images/oc-main.png');"><span>OC</span></div>
+            <div class="image-slot thumb" style="--slot-image: url('./assets/images/persona-main.png');"><span>PESO</span></div>
+          </div>
+        </article>
+
+        <article class="content-card">
+          <span class="pill">Coupling</span>
+          <div class="image-slot couple-img" style="--slot-image: url('./assets/images/couple.png');"><span>COUPLE</span></div>
+          <h3>My Coupling</h3>
+          <p class="couple-name">COUPLE NAME</p>
+          <p class="couple-copy">커플링 대표 이미지와 짧은 문장을 보여주는 미리보기 카드.</p>
+        </article>
+      </section>
+
+    </section>
+    <aside class="right-panel">
+      <section class="dday-card cute-window">
+        <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        <span class="pill">D-DAY</span>
+        <div class="image-slot dday-img" style="--slot-image: url('./assets/images/dday-couple.png');"><span>D-DAY<br>IMAGE</span></div>
+        <strong class="dday" data-start-date="2026-01-01">D+000</strong>
+        <p>COUPLE NAME</p>
+      </section>
+    </aside>
+  </main>
+  <aside class="music-player" aria-label="음악 플레이어">
+    <div class="disc image-slot" style="--slot-image: url('./assets/images/music-cover.png');"><span>♪</span></div>
+    <div class="music-info">
+      <strong class="now-title">Gravity of a Lost Star</strong>
+      <span class="now-artist">My Song</span>
+      <div class="progress"><span></span></div>
+      <div class="player-buttons">
+        <button type="button" class="prev-btn" aria-label="이전 곡">⏮</button>
+        <button type="button" class="play-btn" aria-label="재생 또는 정지">▶</button>
+        <button type="button" class="next-btn" aria-label="다음 곡">⏭</button>
+      </div>
+    </div>
+    <audio id="site-audio" preload="metadata"></audio>
+  </aside>
+  <script src="./script.js"></script>
+</body>
+</html>
